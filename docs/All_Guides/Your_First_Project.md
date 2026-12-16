@@ -8,7 +8,7 @@
 
 Connecting to `mt4.mrpc.pro:443` needs a key:
 
-1. Register (free): [https://mrpc.pro/signup](https://mrpc.pro/signup).
+1. Register (free): [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=rustmt4_en).
 2. Generate a token: [https://mrpc.pro/my](https://mrpc.pro/my).
 3. Export it: `set MRPC_API_KEY=...` (Windows) / `export MRPC_API_KEY=...` (bash).
 

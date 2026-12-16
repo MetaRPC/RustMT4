@@ -41,7 +41,7 @@ cargo build
 
 Connecting to the MetaRPC endpoint (`mt4.mrpc.pro:443`) needs an API key:
 
-1. **Sign up** (free): [https://mrpc.pro/signup](https://mrpc.pro/signup).
+1. **Sign up** (free): [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=rustmt4_en).
 2. **Generate a key** in your dashboard: [https://mrpc.pro/my](https://mrpc.pro/my) → **API Keys**.
 3. **Provide it** via the `MRPC_API_KEY` environment variable (or `api_key` in `settings.json`). The SDK sends it on every call.
 

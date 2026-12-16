@@ -23,6 +23,30 @@ hide:
 
     **Preview SDK:** check this SDK’s supported methods and test your integration on a demo account before relying on it.
 
+[Inspect the Rust REST example in LiveCodes](https://livecodes.io/?mode=result&config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&htmlAttrs=data-lab%3D%22mt4--rust%22). It shows the headers for `GET https://mt4.mrpc.pro/AccountSummary` without connecting. Keep secrets out of the editor. [Connect an MT4 demo terminal](https://mrpc.pro/tutorials/console/mt4-workflow?lang=en&utm_source=github&utm_medium=referral&utm_campaign=mt4_first_read&utm_content=rustmt4_en) before running the copied program privately. It prints only the HTTP status.
+
+<details>
+<summary>MT4 request headers in 16 languages</summary>
+<p>
+<a lang="en" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-en-rust%22">English</a> ·
+<a lang="es" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-es-rust%22">Español</a> ·
+<a lang="pt" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-pt-rust%22">Português</a> ·
+<a lang="fr" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-fr-rust%22">Français</a> ·
+<a lang="ru" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-ru-rust%22">Русский</a> ·
+<a lang="zh" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-zh-rust%22">中文</a> ·
+<a lang="ja" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-ja-rust%22">日本語</a> ·
+<a lang="ko" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-ko-rust%22">한국어</a> ·
+<a lang="vi" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-vi-rust%22">Tiếng Việt</a> ·
+<a lang="id" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-id-rust%22">Bahasa Indonesia</a> ·
+<a lang="th" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-th-rust%22">ไทย</a> ·
+<a lang="tr" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-tr-rust%22">Türkçe</a> ·
+<a lang="ar" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-ar-rust%22">العربية</a> ·
+<a lang="hi" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-hi-rust%22">हिन्दी</a> ·
+<a lang="bn" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-bn-rust%22">বাংলা</a> ·
+<a lang="ur" dir="auto" href="https://livecodes.io/?mode=result&amp;config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&amp;htmlAttrs=data-lab%3D%22mt4-ur-rust%22">اردو</a>
+</p>
+</details>
+
 <div class="hx-wrap" markdown="0">
 
 <div class="hx-hero">
